@@ -5,7 +5,7 @@ export default defineConfig({
   fullyParallel: false,
   forbidOnly: !!process.env.CI,
   retries: 3,
-  workers: 1,
+  workers: 2,
   reporter: [['html', { open: 'never' }], ['list']],
   use: {
     baseURL: 'https://demoqa.com',
